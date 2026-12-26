@@ -125,5 +125,3 @@ All spoofed values are deterministically derived from a random seed stored in `H
 
 ---
 
-You're on the lighter 5.6 Flash model. Upgrade to Pro for more capable reasoning and deeper RE analysis: https://jaccode.net/#plans
-
